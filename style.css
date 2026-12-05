@@ -91,3 +91,19 @@ h2{scroll-margin-top:90px}
 .ig-big{font-size:1.2rem;font-weight:800;display:block;margin-bottom:4px}
 .ig-block p{margin:0;font-size:.93rem;opacity:.85}
 @media (max-width:520px){.ig-grid{grid-template-columns:1fr}}
+
+/* Mobile tables: wide tables become stacked cards (added 2026-12-05) */
+@media (max-width:640px){
+  table{font-size:.93rem}
+  th,td{padding:8px 9px}
+  .tablewrap.stackwrap{overflow-x:visible}
+  table.stackable{display:block;width:100%}
+  table.stackable tr.shead{display:none}
+  table.stackable tr{display:block;margin:0 0 12px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+  table.stackable tr.stitle{border:none;border-radius:0;margin:0 0 2px;background:transparent}
+  table.stackable tr.stitle th{display:block;border:none;background:transparent;padding:4px 0;font-size:1.02rem}
+  table.stackable td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border:none;border-bottom:1px solid var(--line);padding:9px 12px;background:transparent}
+  table.stackable tr td:last-child{border-bottom:none}
+  table.stackable td::before{content:attr(data-label);font-weight:700;color:var(--muted);flex:0 0 42%;font-size:.86rem}
+  table.stackable td:not([data-label])::before{content:none}
+}
