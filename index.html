@@ -63,6 +63,64 @@ gtag('config', 'G-51QXYL3RHW');
 </div>
 
 <a class="btn" href="what-to-do-first.html">Start here: what to do first</a> <a class="btn ghost" href="missions.html">Mission guides</a> <a class="btn ghost" href="cheats.html">Cheat codes</a> <a class="btn ghost" href="gta-6-crashing-fix.html">Crashing fix</a>
+
+<div class="planner">
+<h2 class="planner-h">Session Planner</h2>
+<p class="planner-sub">How long have you got? Pick your time and get a ready-made plan for this session, built from our guides.</p>
+<div class="planner-btns">
+<button class="pbtn" type="button" data-plan="p30">30 minutes</button>
+<button class="pbtn active" type="button" data-plan="p60">1 hour</button>
+<button class="pbtn" type="button" data-plan="peve">Full evening</button>
+</div>
+<div id="planner-out"></div>
+</div>
+<style>
+.planner{background:var(--panel-solid);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:20px 0 4px;text-align:left}
+.planner-h{margin:0 0 4px;font-size:1.3rem}
+.planner-sub{margin:0 0 12px;color:var(--muted)}
+.planner-btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.pbtn{padding:9px 18px;font-size:.95rem;font-weight:700;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer}
+.pbtn:hover{border-color:var(--cyan)}
+.pbtn.active{background:var(--pink);border-color:var(--pink);color:#fff}
+.p-step{display:flex;gap:12px;border-top:1px solid var(--line);padding:12px 0}
+.p-step:first-child{border-top:none}
+.p-num{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.p-body{flex:1}
+.p-title{font-weight:700}
+.p-text{color:var(--muted);margin:2px 0 6px}
+.p-link{font-size:.9rem;font-weight:700}
+</style>
+<script>
+var PLANS={
+p30:{label:"Your 30-minute plan",steps:[
+ {t:"One short mission: Just a Scratch",x:"A quick Chapter 1 job that ends with a free engine repair and respray for the Ganado.",l:"just-a-scratch.html",lt:"Just a Scratch walkthrough"},
+ {t:"Quick cash: Shirley's rum errand",x:"Easy money, roughly $1,300 from a hidden stash. It expires when the chapter ends, so do it early.",l:"how-to-make-money.html",lt:"How to make money"},
+ {t:"Finish clean: save before you quit",x:"Saving is manual and the option hides until you know where it lives. Two minutes now saves a replay later.",l:"how-to-save.html",lt:"How to save your game"}]},
+p60:{label:"Your 1-hour plan",steps:[
+ {t:"Story first: Lab Fees",x:"Collect Brian's rent and crack the lab. The codes are in the walkthrough if you get stuck.",l:"lab-fees.html",lt:"Lab Fees walkthrough"},
+ {t:"Money: sell stolen cars to Moses",x:"The Chapter 2 earner. Steal, deliver, get paid, and it repeats whenever you need cash.",l:"how-to-make-money.html",lt:"How to make money"},
+ {t:"Cheat progress: shooting-range medals",x:"Range medals stack toward the ammo cheats. Twenty-five golds unlock Max Ammo, Infinite Ammo and No Reload.",l:"cheats.html",lt:"All 61 cheat codes"}]},
+peve:{label:"Your full-evening plan",steps:[
+ {t:"Story mission 1: Coming Home",x:"Pick Lucia up from prison and celebrate at the Rusty Anchor. The chapter's big reunion.",l:"coming-home.html",lt:"Coming Home walkthrough"},
+ {t:"Story mission 2: Island Dreams",x:"Dive for treasure, rescue Dobbs, and face the shark. Bring a boat you can afford to lose.",l:"island-dreams.html",lt:"Island Dreams walkthrough"},
+ {t:"Money: jewelry heists and the fences",x:"The Chapter 3 earners, plus where to sell what you lift without getting short-changed.",l:"how-to-make-money.html",lt:"How to make money"},
+ {t:"Explore: clear the map fog",x:"The Gone Fishing route opens up the map the fast way, so tomorrow's sessions start anywhere.",l:"map.html",lt:"GTA 6 map guide"},
+ {t:"Wind down: save and set up tomorrow",x:"Manual save, then a quick look at what to do first so the next session starts running.",l:"how-to-save.html",lt:"How to save your game"}]}
+};
+(function(){
+  var out=document.getElementById('planner-out');
+  var btns=[].slice.call(document.querySelectorAll('.pbtn'));
+  function show(key){
+    var p=PLANS[key]; if(!p||!out)return;
+    out.innerHTML='<p class="planner-sub" style="margin-top:10px"><strong style="color:var(--ink)">'+p.label+'</strong></p>'+p.steps.map(function(s,i){
+      return '<div class="p-step"><div class="p-num">'+(i+1)+'</div><div class="p-body"><div class="p-title">'+s.t+'</div><div class="p-text">'+s.x+'</div><a class="p-link" href="'+s.l+'">'+s.lt+' &rarr;</a></div></div>';
+    }).join('');
+    btns.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-plan')===key);});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-plan'));});});
+  show('p60');
+})();
+</script>
 </div></section>
 
 <main><div class="wrap">
