@@ -46,10 +46,21 @@ gtag('config', 'G-51QXYL3RHW');
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="logo" href="/">GTA 6 <span>STARTER</span></a>
-<nav class="main">
+<a class="logo" href="/" aria-label="GTA 6 Starter home"><img src="/logo.png" alt="GTA 6 Starter" width="512" height="126"></a>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteMenu" aria-haspopup="true"><span aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="main popup" id="siteMenu" aria-label="Main pages" hidden>
+<div class="menu-head"><span>Pages</span><button class="menu-close" id="menuClose" type="button" aria-label="Close menu">&#10005;</button></div>
 <a href="release-date.html" class="active">Release Date</a><a href="price.html">Price &amp; Editions</a><a href="preload.html">Preload</a><a href="pc-release-date.html">PC</a><a href="characters.html">Characters</a><a href="missions.html">Missions</a><a href="map.html">Map</a><a href="about.html">About</a>
 </nav></div></header>
+<script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('siteMenu'),c=document.getElementById('menuClose');
+function close(focus){m.classList.remove('open');m.hidden=true;b.setAttribute('aria-expanded','false');if(focus)b.focus();}
+function open(){m.hidden=false;m.classList.add('open');b.setAttribute('aria-expanded','true');var f=m.querySelector('a');if(f)f.focus();}
+b.addEventListener('click',function(){m.classList.contains('open')?close(true):open();});
+c.addEventListener('click',function(){close(true);});
+document.addEventListener('click',function(e){if(m.classList.contains('open')&&!m.contains(e.target)&&!b.contains(e.target))close(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close(true);});})();
+</script>
 <main><div class="wrap">
 <h1 class="page">GTA 6 unlock time in Japan</h1>
 <div class="answer"><strong>GTA 6 unlocked in Japan at 12:00 AM local time on Thursday, 19 November 2026</strong> on PlayStation 5, and Xbox Series X|S unlocked at the same Tokyo midnight. That put the GTA 6 unlock time in Japan third in the worldwide rollout: 3:00 PM UTC on 18 November, four hours after New Zealand played first. The game is out now in Japan, so there is nothing left to wait for: buy it today and it plays as soon as the download finishes. <span class="badge confirmed">Confirmed</span></div>

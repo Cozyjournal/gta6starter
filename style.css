@@ -1,7 +1,9 @@
+/* Palette 2 "Ocean Pearl Blossom" (approved 2026-12-13): white dominant, 4 colors */
 :root{
-  --bg:#070912; --panel:rgba(20,26,51,.72); --panel-solid:#141a33; --panel2:#1a2142; --ink:#eef1ff; --muted:#a7aed1;
-  --pink:#ff2e88; --cyan:#22d3ee; --purple:#8b5cf6; --green:#34d399; --amber:#fbbf24; --grey:#94a3b8;
-  --line:#2a3260; --radius:14px;
+  --bg:#FFFAFF; --panel:#FFFFFF; --panel-solid:#FFFFFF; --panel2:#EAF3FA; --ink:#0A2463; --muted:#43557A;
+  --pink:#D8315B; --cyan:#3E92CC; --purple:#3E92CC; --green:#1D6FA5; --amber:#B81F49; --grey:#5A6B8C;
+  --cyan-dark:#1D6FA5; --pink-dark:#B81F49;
+  --line:#D9E4F0; --radius:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -106,4 +108,67 @@ h2{scroll-margin-top:90px}
   table.stackable tr td:last-child{border-bottom:none}
   table.stackable td::before{content:attr(data-label);font-weight:700;color:var(--muted);flex:0 0 42%;font-size:.86rem}
   table.stackable td:not([data-label])::before{content:none}
+}
+
+/* === Palette 2 + popup menu + Logo 2 redesign (2026-12-13) === */
+body{background:
+  radial-gradient(900px 480px at 85% -120px,rgba(216,49,91,.08),transparent 60%),
+  radial-gradient(800px 460px at 8% 0,rgba(62,146,204,.09),transparent 60%),
+  var(--bg);
+  background-attachment:fixed}
+a{color:var(--cyan-dark)}
+a:hover{color:var(--pink-dark)}
+header.site{background:rgba(255,250,255,.94);border-bottom:1px solid var(--line)}
+header.site .wrap{position:relative;flex-wrap:nowrap;padding-top:8px;padding-bottom:8px}
+.logo{display:inline-flex;align-items:center;text-decoration:none;flex:0 1 auto;min-width:0}
+.logo img{height:46px;width:auto;display:block}
+.menu-btn{margin-left:auto;flex:0 0 auto;background:var(--pink);color:#fff;border:none;border-radius:10px;
+  font:inherit;font-weight:700;font-size:1rem;padding:10px 18px;cursor:pointer;min-height:46px;
+  box-shadow:0 4px 14px rgba(216,49,91,.30)}
+.menu-btn:hover{background:var(--pink-dark)}
+.menu-btn:focus-visible,.menu-close:focus-visible,nav.main.popup a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+nav.main.popup{display:none;position:absolute;top:calc(100% + 8px);right:16px;width:300px;max-width:calc(100vw - 32px);
+  background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(10,36,99,.18);
+  padding:10px;z-index:30;flex-direction:column;gap:2px;margin:0}
+nav.main.popup.open{display:flex}
+.menu-head{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 8px;
+  font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.menu-close{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:8px;
+  width:38px;height:38px;font-size:1rem;cursor:pointer;line-height:1}
+.menu-close:hover{background:rgba(216,49,91,.10);color:var(--pink-dark)}
+nav.main.popup a{color:var(--ink);text-decoration:none;padding:12px 12px;border-radius:9px;font-size:1rem;
+  min-height:50px;display:flex;align-items:center;border-left:4px solid transparent}
+nav.main.popup a:hover{background:var(--panel2);color:var(--ink);box-shadow:none}
+nav.main.popup a.active{background:rgba(216,49,91,.10);color:var(--pink-dark);font-weight:700;border-left-color:var(--pink);box-shadow:none}
+.hero{background:radial-gradient(600px 300px at 50% -60px,rgba(62,146,204,.16),transparent),radial-gradient(500px 260px at 85% 0,rgba(216,49,91,.12),transparent)}
+.kicker{color:var(--cyan-dark);border-color:rgba(62,146,204,.55);background:rgba(62,146,204,.10)}
+.grad{background:linear-gradient(90deg,var(--pink),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.countdown .cell{box-shadow:0 6px 18px rgba(10,36,99,.08)}
+.countdown .num{background:linear-gradient(180deg,var(--ink),var(--cyan-dark));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{background:var(--pink);box-shadow:0 6px 20px rgba(216,49,91,.32)}
+.btn:hover{background:var(--pink-dark);filter:none}
+.btn.ghost{background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+.btn.ghost:hover{background:var(--panel2)}
+.answer{box-shadow:0 6px 18px rgba(62,146,204,.10)}
+.card{box-shadow:0 4px 14px rgba(10,36,99,.05)}
+.card:hover{border-color:var(--cyan);box-shadow:0 10px 24px rgba(62,146,204,.18)}
+.fact{box-shadow:0 4px 14px rgba(10,36,99,.05)}
+.badge.confirmed{background:rgba(62,146,204,.14);color:var(--cyan-dark);border:1px solid var(--cyan)}
+.badge.reported{background:rgba(216,49,91,.10);color:var(--pink-dark);border:1px solid var(--pink)}
+.badge.na{background:rgba(10,36,99,.06);color:var(--grey);border:1px solid var(--grey)}
+tr:nth-child(even) td{background:rgba(10,36,99,.03)}
+.checklist li{box-shadow:0 4px 14px rgba(10,36,99,.05)}
+.note{background:rgba(216,49,91,.07);border:1px solid var(--pink);color:var(--ink)}
+.alertbar{background:linear-gradient(90deg,rgba(216,49,91,.10),rgba(62,146,204,.12));border:1px solid var(--pink)}
+.shot{box-shadow:0 12px 30px rgba(10,36,99,.14)}
+.toc{background:rgba(62,146,204,.07);border:1px solid rgba(62,146,204,.35)}
+.infographic{background:#fff;border:1px solid rgba(62,146,204,.35)}
+.ig-block{border:1px solid rgba(62,146,204,.35);background:rgba(62,146,204,.06)}
+footer.site a{color:var(--muted)}
+footer.site a:hover{color:var(--pink-dark)}
+@media (max-width:640px){
+  .logo img{height:38px}
+  .menu-btn{padding:9px 14px;min-height:44px;font-size:.95rem}
+  nav.main.popup{left:16px;right:16px;width:auto}
+  header.site .wrap{gap:10px}
 }

@@ -46,10 +46,21 @@ gtag('config', 'G-51QXYL3RHW');
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="logo" href="/">GTA 6 <span>STARTER</span></a>
-<nav class="main">
+<a class="logo" href="/" aria-label="GTA 6 Starter home"><img src="/logo.png" alt="GTA 6 Starter" width="512" height="126"></a>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteMenu" aria-haspopup="true"><span aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="main popup" id="siteMenu" aria-label="Main pages" hidden>
+<div class="menu-head"><span>Pages</span><button class="menu-close" id="menuClose" type="button" aria-label="Close menu">&#10005;</button></div>
 <a href="release-date.html">Release Date</a><a href="price.html">Price &amp; Editions</a><a href="preload.html">Preload</a><a href="pc-release-date.html">PC</a><a href="characters.html">Characters</a><a href="missions.html">Missions</a><a href="map.html">Map</a><a href="about.html">About</a>
 </nav></div></header>
+<script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('siteMenu'),c=document.getElementById('menuClose');
+function close(focus){m.classList.remove('open');m.hidden=true;b.setAttribute('aria-expanded','false');if(focus)b.focus();}
+function open(){m.hidden=false;m.classList.add('open');b.setAttribute('aria-expanded','true');var f=m.querySelector('a');if(f)f.focus();}
+b.addEventListener('click',function(){m.classList.contains('open')?close(true):open();});
+c.addEventListener('click',function(){close(true);});
+document.addEventListener('click',function(e){if(m.classList.contains('open')&&!m.contains(e.target)&&!b.contains(e.target))close(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close(true);});})();
+</script>
 <main><div class="wrap">
 <h1 class="page">GTA 5 APK Download</h1>
 <div class="answer"><strong>No. There is no official GTA 5 APK.</strong> The facts: Rockstar Games released Grand Theft Auto V only for consoles and PC. PlayStation 3 and Xbox 360 on 17 September 2013. PlayStation 4 and Xbox One on 18 November 2014. PC on 14 April 2015. PlayStation 5 and Xbox Series X|S on 15 March 2022. No Android or iOS version exists on any date. Rockstar's own Google Play publisher page lists GTA San Andreas, GTA Vice City, GTA III, GTA Liberty City Stories and GTA Chinatown Wars, and no GTA 5. So every GTA 5 APK file offered on other sites is fake or unsafe: a fan clone, a renamed older game, or malware. There is no real GTA 5 APK to install; the working alternative is streaming the real game from your own PC, your own console, or a cloud service, and each route is explained below. <span class="badge na">Not announced</span></div>

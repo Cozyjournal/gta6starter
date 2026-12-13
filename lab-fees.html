@@ -46,10 +46,21 @@ gtag('config', 'G-51QXYL3RHW');
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="logo" href="/">GTA 6 <span>STARTER</span></a>
-<nav class="main">
+<a class="logo" href="/" aria-label="GTA 6 Starter home"><img src="/logo.png" alt="GTA 6 Starter" width="512" height="126"></a>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteMenu" aria-haspopup="true"><span aria-hidden="true">&#9776;</span> Menu</button>
+<nav class="main popup" id="siteMenu" aria-label="Main pages" hidden>
+<div class="menu-head"><span>Pages</span><button class="menu-close" id="menuClose" type="button" aria-label="Close menu">&#10005;</button></div>
 <a href="release-date.html">Release Date</a><a href="price.html">Price &amp; Editions</a><a href="preload.html">Preload</a><a href="pc-release-date.html">PC</a><a href="characters.html">Characters</a><a href="missions.html" class="active">Missions</a><a href="map.html">Map</a><a href="about.html">About</a>
 </nav></div></header>
+<script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('siteMenu'),c=document.getElementById('menuClose');
+function close(focus){m.classList.remove('open');m.hidden=true;b.setAttribute('aria-expanded','false');if(focus)b.focus();}
+function open(){m.hidden=false;m.classList.add('open');b.setAttribute('aria-expanded','true');var f=m.querySelector('a');if(f)f.focus();}
+b.addEventListener('click',function(){m.classList.contains('open')?close(true):open();});
+c.addEventListener('click',function(){close(true);});
+document.addEventListener('click',function(e){if(m.classList.contains('open')&&!m.contains(e.target)&&!b.contains(e.target))close(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close(true);});})();
+</script>
 <main><div class="wrap">
 <h1 class="page">GTA 6 Lab Fees: collect Brian's rent and stash the acid</h1>
 <div class="answer"><strong>Spoiler warning:</strong> this guide describes one Chapter 1 story mission, a rent collection that turns into a drug pickup. <strong>GTA 6 Lab Fees</strong> sends Jason to Moonstone Boutique in Key Lento to collect Brian's rent. The clerk has no money, so Jason takes acid from the lab behind the shop instead, lab door code <strong>0420</strong>, then delivers it to Brian's lockup at the southern end of the Keys, lockup code <strong>7700</strong>. The reward is <strong>$600</strong>, and the mission unlocks your first stolen-goods drop-off. Everything below is <strong>Reported</strong> from launch-week walkthroughs (checked 1 December 2026); Rockstar has published no official guide of its own.</div>
