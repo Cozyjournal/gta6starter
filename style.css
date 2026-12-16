@@ -264,3 +264,26 @@ footer.site a:hover{color:var(--pink-dark)}
  .hero-overlay .kicker{font-size:.62rem;letter-spacing:.8px;padding:5px 10px;line-height:1.5}
 }
 .hero .hero-below p.lead{text-align:left;margin:0 0 14px;max-width:820px}
+
+/* Hero badge + mobile sizing fix (Sualeha correction 2026-12-16 15:10: OUT NOW box placement, bigger boxes, image must not cover whole mobile screen) */
+.out-now-badge{position:absolute;z-index:3;top:18px;left:18px;display:inline-flex;align-items:center;gap:8px;background:var(--pink);color:#fff;font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;padding:9px 16px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.35);line-height:1}
+.out-dot{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.28)}
+.hero-banner img{height:min(540px,72vh)}
+.hero-overlay .btn{min-height:58px;padding:16px 26px;font-size:1.05rem;border-radius:14px}
+@media (max-width:820px){
+ .home-hero{padding:12px 0 18px}
+ .hero-banner img{height:clamp(460px,62svh,530px);object-position:center 26%}
+ .out-now-badge{top:14px;left:14px;font-size:.78rem;padding:9px 15px}
+ .hero-overlay{padding:18px 16px 16px}
+ .home-hero .hero-overlay h1{font-size:2.05rem;margin-bottom:8px}
+ .hero-overlay .hero-sub{font-size:.98rem;line-height:1.45;margin-bottom:14px}
+ .hero-overlay .hero-ctas{gap:12px}
+ .hero-overlay .btn{min-height:64px;padding:14px 10px;font-size:1.05rem;line-height:1.2;border-radius:14px}
+ .hero-overlay .hero-ctas .btn:first-child{min-height:60px}
+ .hero-overlay .hero-ctas .btn:last-child{grid-column:1/-1;min-height:58px}
+ .stat-chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .stat{padding:14px 16px;border-radius:16px}
+ .stat strong{font-size:1.3rem}
+ .quicknav a{padding:10px 16px;font-size:.98rem}
+}
+@media (max-width:420px){.hero-banner img{height:clamp(450px,62svh,520px)}.home-hero .hero-overlay h1{font-size:1.95rem}}
