@@ -263,3 +263,4 @@ footer.site a:hover{color:var(--pink-dark)}
  .hero-banner::after{background:linear-gradient(0deg,rgba(4,10,32,.92) 0%,rgba(4,10,32,.72) 55%,rgba(4,10,32,.28) 100%)}
  .hero-overlay .kicker{font-size:.62rem;letter-spacing:.8px;padding:5px 10px;line-height:1.5}
 }
+.hero .hero-below p.lead{text-align:left;margin:0 0 14px;max-width:820px}
