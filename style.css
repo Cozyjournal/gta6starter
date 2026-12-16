@@ -195,3 +195,36 @@ footer.site a:hover{color:var(--pink-dark)}
 .guide-search input:focus{outline:3px solid rgba(62,146,204,.45);border-color:var(--cyan)}
 .guide-search p{margin:8px 0 0;font-size:.9rem}
 @media (max-width:820px){.hero-grid{grid-template-columns:1fr;gap:18px}.home-hero{padding:24px 0 18px}.hero-ctas .btn{flex:1 1 auto;text-align:center}}
+
+/* White homepage redesign (Sualeha approved 2026-12-16: sample layout, white not black, large hero image) */
+.home-hero{padding:34px 0 28px;background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.hero-grid{grid-template-columns:.92fr 1.08fr;gap:34px}
+.home-hero h1{font-size:3.1rem;line-height:1.04;letter-spacing:-.5px;color:var(--ink)}
+.hero-sub{font-size:1.12rem;font-weight:700;color:var(--cyan-dark);margin:0 0 10px}
+.hero-fig img{width:100%;height:540px;object-fit:cover;border-radius:22px;box-shadow:0 24px 54px rgba(10,36,99,.22)}
+.stat-chips{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;box-shadow:0 6px 18px rgba(10,36,99,.07)}
+.stat strong{display:block;font-size:1.25rem;line-height:1.1;color:var(--ink)}
+.stat span{font-size:.72rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
+.top-guides-h{margin-top:6px}
+.top-grid{grid-template-columns:repeat(4,1fr)}
+.card.img-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.card.img-card img{width:100%;height:170px;object-fit:cover;display:block}
+.top-grid .card.img-card img{height:190px}
+.card.img-card .card-body{padding:16px;display:block}
+@media (max-width:820px){
+ .home-hero{padding:20px 0 18px}
+ .hero-grid{grid-template-columns:1fr;gap:16px}
+ .home-hero h1{font-size:2.15rem}
+ .hero-fig{order:-1}
+ .hero-fig img{height:300px;border-radius:18px}
+ .hero-fig figcaption{display:none}
+ .top-grid{grid-template-columns:1fr 1fr}
+ .top-grid .card.img-card img{height:130px}
+ .card.img-card img{height:150px}
+ .stat{padding:8px 12px}.stat strong{font-size:1.05rem}
+}
+@media (max-width:420px){.hero-fig img{height:270px}.top-grid{gap:10px}}
+.hero-grid{align-items:start}
+.home-hero .kicker{letter-spacing:1.8px}
+@media (min-width:821px){.home-hero .kicker{white-space:nowrap;font-size:.72rem}.stat-chips{flex-wrap:nowrap}.stat{padding:10px 13px}}
