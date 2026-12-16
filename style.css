@@ -315,3 +315,30 @@ footer.site .foot-col a:hover{color:var(--pink-dark);text-decoration:underline;t
 .guides-grid a:hover{border-color:var(--pink);color:var(--pink-dark)}
 @media(max-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr)}.guides-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.foot-top{flex-direction:column}.all-guides-btn{width:100%}.foot-grid{grid-template-columns:1fr 1fr;gap:20px}.guides-grid{grid-template-columns:1fr}.guides-panel{padding:20px}.foot-bottom{flex-direction:column}}
+
+/* Engagement: next step, related guides, sticky quick links (2026-12-16) */
+.next-step{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:linear-gradient(90deg,rgba(216,49,91,.09),rgba(62,146,204,.10));border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0}
+.next-step strong{font-size:.95rem}
+.next-step a{background:#fff;border:1px solid var(--pink);color:var(--pink-dark);border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700;font-size:.93rem}
+.next-step a:hover{background:var(--pink);color:#fff}
+.related-guides{margin:30px 0 8px}
+.related-guides h2{margin-top:0}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.related-card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.related-card:hover{border-color:var(--pink);transform:translateY(-2px)}
+.related-card strong{display:block;margin-bottom:4px}
+.related-card span{color:var(--muted);font-size:.92rem}
+.toc ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.toc li{margin:0}
+.toc a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.92rem;font-weight:600}
+.toc a:hover{border-color:var(--cyan);text-decoration:none}
+.sticky-quick{display:none}
+.top-guides-h{font-size:1.6rem}
+@media(max-width:720px){
+ .related-grid{grid-template-columns:1fr}
+ .next-step a{flex:1 1 42%;text-align:center;padding:11px 8px}
+ .sticky-quick{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;background:rgba(10,36,99,.96);border-radius:14px;padding:8px;gap:6px;box-shadow:0 10px 30px rgba(10,36,99,.35)}
+ .sticky-quick a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;padding:10px 2px;border-radius:9px;background:rgba(255,255,255,.12)}
+ .sticky-quick a:active{background:var(--pink)}
+ body.has-sticky-quick{padding-bottom:76px}
+}
