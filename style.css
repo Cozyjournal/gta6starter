@@ -342,3 +342,9 @@ footer.site .foot-col a:hover{color:var(--pink-dark);text-decoration:underline;t
  .sticky-quick a:active{background:var(--pink)}
  body.has-sticky-quick{padding-bottom:76px}
 }
+
+/* Hero spacing trim 2026-12-23 */
+.home-hero{padding:12px 0 20px}
+.hero-banner img{height:480px}
+@media (max-width:820px){.home-hero{padding:8px 0 16px}.hero-banner img{height:440px}.hero-overlay{padding:18px}}
+@media (max-width:420px){.hero-banner img{height:420px}}
